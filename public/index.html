@@ -4,7 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zhitong (Payton) Guo</title>
-<meta name="description" content="Zhitong (Payton) Guo, Research Scientist at Meta Superintelligence Labs, working on post-training and inference for Muse.">
+<meta name="description" content="Zhitong Guo works on post-training and inference for Muse at Meta Superintelligence Labs. Make GPUs go brrr. Anything that makes LMs run faster, work better.">
+<meta property="og:title" content="Zhitong (Payton) Guo">
+<meta property="og:description" content="Make GPUs go brrr. Post-training and inference for Muse at Meta Superintelligence Labs. Anything that makes LMs run faster, work better.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
@@ -69,6 +73,9 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 }
 h1 { font: 600 1.75rem/1.2 var(--serif); margin: 22px 0 10px; letter-spacing: -0.01em; }
 .motto { font: 15px/1.5 var(--mono); margin: 0 0 18px; }
+.voice { font: 700 13px/1.5 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--agent); margin: 0 0 6px; }
+.brrr { font: 700 1.5rem/1.2 var(--serif); margin: 0 0 14px; }
+.brrr em { font-style: italic; color: var(--agent); }
 .intro { color: var(--muted); margin: 0 0 20px; }
 .intro strong { color: var(--fg); }
 .links { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; font: 13px var(--mono); }
@@ -110,6 +117,26 @@ h1 { font: 600 1.75rem/1.2 var(--serif); margin: 22px 0 10px; letter-spacing: -0
 .legend .h { border-radius: 50%; background: var(--human); }
 .legend .a { border-radius: 2px; background: var(--agent); }
 
+.sections { max-width: 1120px; margin: 0 auto; padding: 0 28px 28px; }
+.sec { padding: 36px 0; border-top: 1px solid var(--line); }
+.sec-label { font: 700 12px var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--agent); margin: 0 0 8px; }
+.sec h2 { font: 600 1.6rem/1.2 var(--serif); margin: 0 0 18px; }
+.news { list-style: none; padding: 0; margin: 0; }
+.news li { display: grid; grid-template-columns: 104px 1fr; gap: 18px; padding: 9px 0; border-bottom: 1px solid var(--line); }
+.news li:last-child { border-bottom: 0; }
+.news span { font: 700 13px var(--mono); color: var(--muted); padding-top: 3px; }
+.news p { margin: 0; }
+.pubs { list-style: none; padding: 0; margin: 0; }
+.pubs li { padding: 16px 0; border-bottom: 1px solid var(--line); }
+.pubs li:last-child { border-bottom: 0; }
+.pub-title { font: 600 1.15rem/1.3 var(--serif); margin: 0; }
+.pub-authors { color: var(--muted); margin-top: 3px; }
+.pub-authors strong { color: var(--fg); }
+.pub-venue { font: 12.5px var(--mono); color: var(--muted); margin-top: 4px; }
+.pub-links { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 9px; }
+.pub-links a { display: inline-block; padding: 4px 11px; border: 1px solid var(--line); border-radius: 999px; color: var(--fg); font: 700 12.5px var(--sans); }
+.footnote { font-size: 13px; color: var(--muted); margin: 12px 0 0; }
+
 footer {
   max-width: 1120px;
   margin: 0 auto;
@@ -143,10 +170,12 @@ footer {
     <img class="avatar" src="profile.jpg" alt="Zhitong (Payton) Guo" width="160" height="160">
     <h1>Zhitong (Payton) Guo</h1>
     <p class="motto">human 👭 agents 👭 earth 👭 universe</p>
-    <p class="intro">My work focuses on post-training and inference for <strong>Muse</strong>. I am currently a Research Scientist at <a href="https://about.meta.com/" target="_blank" rel="noopener noreferrer">Meta Superintelligence Labs</a>. Before that, I was at the <a href="https://lti.cmu.edu/" target="_blank" rel="noopener noreferrer">Language Technologies Institute (LTI)</a> at Carnegie Mellon University.</p>
+    <p class="voice">researcher. builder.</p>
+    <p class="brrr">Make GPUs go <em>brrr</em>.</p>
+    <p class="intro">I work on anything that makes LMs run faster, work better. At <a href="https://about.meta.com/" target="_blank" rel="noopener noreferrer">Meta Superintelligence Labs</a>, my work is post-training and inference for <strong>Muse</strong>. Before Meta, I was at <a href="https://www.cs.cmu.edu/" target="_blank" rel="noopener noreferrer">Carnegie Mellon University&rsquo;s School of Computer Science</a>, fortunate to be advised by Prof. Graham Neubig.</p>
     <ul class="links">
       <li><a href="mailto:zhitongg@alumni.cmu.edu">mail</a></li>
-      <li><a href="https://calendly.com/zhitongg-alumni/30min" target="_blank" rel="noopener noreferrer">coffee chat</a></li>
+      <li><a href="https://calendly.com/zhitongg-alumni/30min" target="_blank" rel="noopener noreferrer">Book a 30-min chat</a></li>
       <li><a href="https://github.com/zhitongguo" target="_blank" rel="noopener noreferrer">github</a></li>
       <li><a href="https://www.linkedin.com/in/payton-guo/" target="_blank" rel="noopener noreferrer">linkedin</a></li>
       <li><a href="https://x.com/topayton401" target="_blank" rel="noopener noreferrer">x</a></li>
@@ -165,6 +194,48 @@ footer {
     </div>
   </section>
 </main>
+<div class="sections">
+  <section class="sec">
+    <p class="sec-label">01 &middot; News</p>
+    <h2>News</h2>
+    <ul class="news">
+      <li><span>Sep 2026</span><p>Muse launched.</p></li>
+      <li><span>Jul 2026</span><p>Paper on user-conditioned evaluation of personal LLM agents accepted as an oral at the KDD 2026 PILA Workshop.</p></li>
+      <li><span>Jun 2026</span><p>Experience Graphs posted to arXiv.</p></li>
+    </ul>
+  </section>
+  <section class="sec">
+    <p class="sec-label">02 &middot; Papers</p>
+    <h2>Selected Publications</h2>
+    <ol class="pubs">
+      <li>
+        <p class="pub-title">Improving LLM-based Autonomous Web Agents with Filtering</p>
+        <div class="pub-authors"><strong>Zhitong Guo*</strong>, Jing Yu Koh, Ruiyu Li</div>
+        <div class="pub-venue">arXiv:2609.27770 &middot; August 2026</div>
+        <div class="pub-links"><a href="https://arxiv.org/abs/2609.27770" target="_blank" rel="noopener noreferrer">arXiv</a><a href="https://arxiv.org/pdf/2609.27770" target="_blank" rel="noopener noreferrer">PDF</a><a href="https://github.com/ZhitongGuo/11711-webarena" target="_blank" rel="noopener noreferrer">Code</a></div>
+      </li>
+      <li>
+        <p class="pub-title">Toward User-Conditioned Evaluation of Personal LLM Agents under Temporal Interventions</p>
+        <div class="pub-authors">Pin Qian, Su Wang, Yihang Chen, Qiaolin Yu, Xiaoyuan Wang, <strong>Zhitong Guo</strong>, et al.</div>
+        <div class="pub-venue">KDD 2026 Workshop on Personal Intelligence in the Agentic AI Era (PILA), oral &middot; arXiv:2607.21635</div>
+        <div class="pub-links"><a href="https://arxiv.org/abs/2607.21635" target="_blank" rel="noopener noreferrer">arXiv</a><a href="https://arxiv.org/pdf/2607.21635" target="_blank" rel="noopener noreferrer">PDF</a></div>
+      </li>
+      <li>
+        <p class="pub-title">Experience Graphs: The Data Foundation for Self-Improving Agents</p>
+        <div class="pub-authors">Gang Liao, Yujia He, Abdullah Ozturk, Zhouyang Li, Ying Wang, <strong>Zhitong Guo</strong>, et al.</div>
+        <div class="pub-venue">CIDR 2027 &middot; arXiv:2606.29823</div>
+        <div class="pub-links"><a href="https://arxiv.org/abs/2606.29823" target="_blank" rel="noopener noreferrer">arXiv</a><a href="https://arxiv.org/pdf/2606.29823" target="_blank" rel="noopener noreferrer">PDF</a></div>
+      </li>
+      <li>
+        <p class="pub-title">TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks</p>
+        <div class="pub-authors">Frank F. Xu, Yufan Song, Boxuan Li, et al., <strong>Zhitong Guo</strong>, et al.</div>
+        <div class="pub-venue">NeurIPS 2025, Datasets and Benchmarks Track &middot; arXiv:2412.14161</div>
+        <div class="pub-links"><a href="https://arxiv.org/abs/2412.14161" target="_blank" rel="noopener noreferrer">arXiv</a><a href="https://arxiv.org/pdf/2412.14161" target="_blank" rel="noopener noreferrer">PDF</a><a href="https://the-agent-company.com" target="_blank" rel="noopener noreferrer">Code</a></div>
+      </li>
+    </ol>
+    <p class="footnote">* Equal contribution.</p>
+  </section>
+</div>
 <footer>© <span id="yr">2026</span> zhitong.guo</footer>
 
 <script>
