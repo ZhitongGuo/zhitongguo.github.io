@@ -8,10 +8,14 @@
 <meta property="og:title" content="Zhitong (Payton) Guo">
 <meta property="og:description" content="Make GPUs go brrr. Post-training and inference for Muse at Meta Superintelligence Labs. Anything that makes LMs run faster, work better.">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://zhitongguo.github.io/og-image.jpg">
+<meta property="og:image:width" content="900">
+<meta property="og:image:height" content="1200">
+<meta property="og:image:alt" content="Zhitong (Payton) Guo">
+<meta name="twitter:image" content="https://zhitongguo.github.io/og-image.jpg">
 <meta name="twitter:card" content="summary">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0b0c10" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#fbfaf7">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <style>
 :root {
@@ -29,21 +33,6 @@
   --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #0b0c10;
-    --card: #12141a;
-    --fg: #ececf1;
-    --muted: #a7a7b0;
-    --faint: #8c8c96;
-    --line: rgba(255, 255, 255, 0.1);
-    --agent: #22d3ee;
-    --human: #fbbf24;
-    --ok: #4ade80;
-    --no: #f87171;
-    --link: #67e8f9;
-  }
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
@@ -151,16 +140,21 @@ footer {
   .avatar { width: 96px; height: 96px; grid-row: span 2; }
   h1 { margin: 0 0 6px; font-size: 1.45rem; }
   .motto { margin: 0; font-size: 14px; }
-  .intro, .links { grid-column: 1 / -1; }
+  .intro, .links, .voice, .brrr { grid-column: 1 / -1; }
+  .voice { margin-top: 18px; }
   .intro { margin-top: 18px; }
 }
 @media (max-width: 560px) {
   .page { padding-left: 18px; padding-right: 18px; }
+  .sections { padding-left: 18px; padding-right: 18px; }
   #scene { height: 240px; }
-  .chips button { font-size: 12.5px; padding: 3px 9px; }
+  .chips button { font-size: 12.5px; padding: 6px 12px; }
+  .links a, .pub-links a { padding: 8px 13px; }
   .caption { flex-direction: column; gap: 6px; }
   .legend i:first-child { margin-left: 0; }
-  footer { padding-left: 18px; }
+  .news li { grid-template-columns: 1fr; gap: 2px; }
+  .news span { padding-top: 0; }
+  footer { padding-left: 18px; padding-right: 18px; }
 }
 </style>
 </head>
@@ -246,7 +240,6 @@ footer {
   var ctx = cv.getContext && cv.getContext("2d");
   if (!ctx) return;
   var reduceQ = window.matchMedia("(prefers-reduced-motion: reduce)");
-  var darkQ = window.matchMedia("(prefers-color-scheme: dark)");
   var chipsEl = document.querySelector(".chips");
   var hintEl = document.getElementById("hint");
 
@@ -562,7 +555,6 @@ footer {
   document.addEventListener("visibilitychange", function () { if (!document.hidden) kick(); });
   var rt;
   window.addEventListener("resize", function () { clearTimeout(rt); rt = setTimeout(function () { resize(); render(0, reduceQ.matches); }, 120); });
-  if (darkQ.addEventListener) darkQ.addEventListener("change", function () { colors(); render(0, reduceQ.matches); });
   if (reduceQ.addEventListener) reduceQ.addEventListener("change", function () { if (reduceQ.matches) render(0, true); else kick(); });
 
   colors(); resize(); select(0);
